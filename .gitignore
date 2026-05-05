@@ -1,0 +1,7 @@
+package-lock.json
+node_modules/
+dist/*
+!dist/background.js
+!dist/sidepanel.js
+build/
+out/
