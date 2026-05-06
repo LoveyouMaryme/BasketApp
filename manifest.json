@@ -6,11 +6,12 @@
   "action": {
     "default_icon": "assets/pictures/gift-basket.png"
   },
+  "background": {
+    "service_worker": "dist/background.js",
+    "type": "module"
+  },
   "permissions": ["storage", "sidePanel"],
   "side_panel": {
     "default_path": "popup.html"
-  },
-  "background": {
-    "service_worker": "dist/background.js"
   }
 }
