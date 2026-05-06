@@ -1,0 +1,27 @@
+{
+  "name": "basket-extension",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/LoveyouMaryme/BasketApp#readme",
+  "bugs": {
+    "url": "https://github.com/LoveyouMaryme/BasketApp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LoveyouMaryme/BasketApp.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "popup.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.315",
+    "typescript": "^6.0.3"
+  }
+}

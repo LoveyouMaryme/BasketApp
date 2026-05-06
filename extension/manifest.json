@@ -1,0 +1,17 @@
+{
+  "name": "Basket Extension",
+  "description": "A simple extension to add items to a basket and track their sales.",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_icon": "assets/pictures/gift-basket.png"
+  },
+  "background": {
+    "service_worker": "dist/background.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "sidePanel"],
+  "side_panel": {
+    "default_path": "popup.html"
+  }
+}
