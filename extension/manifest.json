@@ -10,8 +10,15 @@
     "service_worker": "dist/background.js",
     "type": "module"
   },
-  "permissions": ["storage", "sidePanel"],
+  "permissions": ["storage", "sidePanel", "scripting", "activeTab"],
   "side_panel": {
     "default_path": "popup.html"
-  }
+  },
+  "content_scripts": [
+    {
+      "matches": ["amazon.ca"],
+      "js": ["dist/content.js"],
+      "css": []
+    }
+  ]
 }
