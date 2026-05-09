@@ -16,13 +16,15 @@
   "type": "commonjs",
   "main": "popup.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "vitest",
     "build": "esbuild src/content.ts src/popup.ts src/background.ts --bundle --outdir=dist --format=iife",
     "watch": "esbuild src/content.ts src/popup.ts src/background.ts --bundle --outdir=dist --format=iife --watch"
   },
   "devDependencies": {
     "@types/chrome": "^0.0.315",
     "esbuild": "^0.28.0",
-    "typescript": "^6.0.3"
+    "jsdom": "^29.1.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
   }
 }
