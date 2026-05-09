@@ -1,9 +1,6 @@
 package-lock.json
 node_modules/
 extension/dist/*
-!extension/dist/background.js
-!extension/dist/sidepanel.js
-!extension/dist/popup.js
 build/
 out/
 backend/venv
