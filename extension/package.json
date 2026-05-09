@@ -17,11 +17,12 @@
   "main": "popup.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc",
-    "watch": "tsc -w"
+    "build": "esbuild src/content.ts src/popup.ts src/background.ts --bundle --outdir=dist --format=iife",
+    "watch": "esbuild src/content.ts src/popup.ts src/background.ts --bundle --outdir=dist --format=iife --watch"
   },
   "devDependencies": {
     "@types/chrome": "^0.0.315",
+    "esbuild": "^0.28.0",
     "typescript": "^6.0.3"
   }
 }
