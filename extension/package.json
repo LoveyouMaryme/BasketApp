@@ -16,7 +16,7 @@
   "type": "commonjs",
   "main": "popup.js",
   "scripts": {
-    "test": "vitest",
+    "test": "vitest --environment jsdom",
     "build": "esbuild src/content.ts src/popup.ts src/background.ts --bundle --outdir=dist --format=iife",
     "watch": "esbuild src/content.ts src/popup.ts src/background.ts --bundle --outdir=dist --format=iife --watch"
   },
